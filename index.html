@@ -815,8 +815,8 @@ for (const [idx,id] of order.entries()) {
     svg.append(group);a.append(svg);
   }else if(id==="love"){
     for(const part of [
-      {text:"Hog НЕ alone",x:42,y:33,w:65,h:22,size:10.5},
-      {text:"Топ 5 любовных советов,\nкак не остаться в\nРождество одному!",x:51,y:61,w:79,h:46,size:7.5}
+      {text:"Hog НЕ alone",x:45.5,y:24.5,w:65,h:22,size:10.5},
+      {text:"Топ 5 любовных советов,\nкак не остаться в\nРождество одному!",x:51,y:56.5,w:79,h:46,size:7.5}
     ]){
       const title=document.createElement("span");title.className="note-label";title.textContent=part.text;
       for(const [key,value] of Object.entries({tx:part.x+"%",ty:part.y+"%",tw:part.w+"%",th:part.h+"%",angle:label.angle+"deg","font-size":part.size}))title.style.setProperty("--"+key,value);
